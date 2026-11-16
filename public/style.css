@@ -36,7 +36,7 @@ a:hover{color:var(--mango2)}
 .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .nav a{color:var(--cream);text-decoration:none;font:700 13px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
 .nav a:hover,.nav a[aria-current=page]{border-bottom-color:var(--lantern);color:#fff}
-.nav a.btn{border-bottom:0;padding:11px 18px}
+.nav a.btn{padding:11px 18px}
 .nav a.btn:hover{color:#fff}
 
 /* buttons */

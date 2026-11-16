@@ -1,0 +1,8 @@
+{
+  "name": "lumpia-rva",
+  "version": "1.0.0",
+  "description": "Lumpia RVA — Filipino family-recipes restaurant at 700 E Main St, Richmond VA (static site + node form relay)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

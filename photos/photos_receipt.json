@@ -1,0 +1,55 @@
+{
+ "slug": "lumpia-rva",
+ "biz": "Lumpia RVA",
+ "matched_name": "Lumpia RVA",
+ "matched_addr": "700 E Main St, Richmond, VA 23219",
+ "fid": "0x89b111ad511eb89b:0xf2c9dd8259dfeae8",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:36-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 213025,
+   "w": 900,
+   "h": 675,
+   "sha256": "7b3d6b0b407c04b2"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 98990,
+   "w": 900,
+   "h": 675,
+   "sha256": "5aa2472082cc7fcb"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 97505,
+   "w": 900,
+   "h": 675,
+   "sha256": "1febe9c4ad3b01f4"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 133392,
+   "w": 900,
+   "h": 675,
+   "sha256": "c54ce09e0b18736d"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 174311,
+   "w": 900,
+   "h": 675,
+   "sha256": "2a56370246149ddc"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 193296,
+   "w": 900,
+   "h": 675,
+   "sha256": "495bb6055ed80207"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
